@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Pee Dash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        
+        <div id="ui">
+            <div id="urgencyBar">
+                <div id="urgencyFill">25%</div>
+            </div>
+            <div id="distance">ゴールまで: 2000m</div>
+        </div>
+
+        <button id="holdBtn" class="control-btn">我慢<br>(連打)</button>
+        <button id="jumpBtn" class="control-btn">ジャンプ</button>
+
+        <div id="titleScreen">
+            <div class="screen-title">🚽 Pee Dash 🏃</div>
+            <div class="message">トイレまで走れ！<br>我慢ゲージが限界に達する前にゴールせよ！<br><br>操作: スペースキー = ジャンプ / Sキー = 我慢(連打)</div>
+            <button class="screen-btn" onclick="startGame()">スタート</button>
+        </div>
+
+        <div id="gameOverScreen" class="hidden">
+            <div class="screen-title">😱 ゲームオーバー</div>
+            <div class="message">ああ...間に合わなかった！</div>
+            <button class="screen-btn" onclick="restartGame()">もう一度</button>
+        </div>
+
+        <div id="clearScreen" class="hidden">
+            <div class="screen-title">🎉 クリア！</div>
+            <div class="message">やった！間に合った！</div>
+            <button class="screen-btn" onclick="restartGame()">もう一度</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
